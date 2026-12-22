@@ -309,3 +309,7 @@ Added the playbook procedure “Test a constrained learned correction against it
 ### 2026-10-24 — Shared procedure update: sealed-manuscript reference verification
 
 Added the playbook procedure “Verify the references in a sealed manuscript” from manufacturing's user-requested v0.24 audit. It separates real-source identification from exact metadata, publication status, full claim support and retraction clearance; handles publisher blocks through explicit primary-source alternatives; and preserves the delivered manuscript. Source findings and completion remain manufacturing-only. No sibling files, shared skill, system environment, Git index or publication state changed.
+
+### 2026-12-22 — MIT license for original software
+
+Added the standard [MIT license](../LICENSE) and documented its [scope](../README.md#license) for original software. Manuscripts, research notes, data, figures, results and third-party materials are excluded. Checked the tracked source history, compared the text with GitHub’s MIT template and verified the README link. No study files changed as part of this update. The remaining check is GitHub’s license detection after publication.

@@ -12,7 +12,7 @@ No project has reproduced a paper baseline. Manufacturing has completed [final e
 
 All three follow the [shared publication, writing and title standards](docs/PUBLICATION_STANDARDS.md): aim for leading journals through rigorous distinct research, use natural academic prose, and choose strong titles supported by the eventual contribution. These preferences are persistent project instructions, not claims of acceptance or results.
 
-Private repository: [MatrixUsman/DigitalTwin](https://github.com/MatrixUsman/DigitalTwin), branch `main`. It stores project documents and future eligible source/configuration files. Datasets, access records, environments, run outputs and the reinstallable third-party skill package remain excluded by `.gitignore`. To restore the skill on another machine, follow its [pinned installation record](docs/RESEARCH_SKILL_SETUP.md), adapting the local destination path. Git does not preserve empty directories; recreate the documented local storage directories when needed.
+The [DigitalTwin repository](https://github.com/MatrixUsman/DigitalTwin) stores project documents, source code and configuration files on the `main` branch. Datasets, access records, environments, run outputs and the reinstallable third-party skill package remain excluded by `.gitignore`. To restore the skill on another machine, follow its [pinned installation record](docs/RESEARCH_SKILL_SETUP.md), adapting the local destination path. Git does not preserve empty directories; recreate the documented local storage directories when needed.
 
 ```text
 DigitalTwin/
@@ -28,6 +28,12 @@ DigitalTwin/
 ```
 
 Each topic has its own `PROJECT_BRIEF.md`, `AGENTS.md`, `STATUS.md`, and folders for `docs/`, `papers/`, `datasets/`, `baselines/`, `configs/`, `src/`, `tests/`, `experiments/`, and `manuscript/`. Their README files explain what belongs there. These are research scaffolds; no model implementation or downloaded dataset is implied.
+
+## License
+
+The [MIT License](LICENSE) applies to the original software source code in this repository, including Python modules, scripts and tests. Keep the copyright and permission notices with any copies or substantial portions of the code.
+
+The license excludes manuscripts, research notes, datasets, figures, results and other non-code materials. Third-party code and materials remain subject to their own terms.
 
 ## How to work here
 
